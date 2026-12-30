@@ -1,7 +1,7 @@
 # 👋 Hi, I'm ASWAN SAJEEV
 
 ### ⚡ Electrical & Electronics Engineering Student  
-### 🤖 AI • 🚁 Drone Technology • 🔧 Embedded Systems Enthusiast  
+### 🤖 Electrical Machine •🚁 Power System  • 🔧EV  
 
 I’m an engineering student at **NIT Andhra Pradesh**, passionate about building intelligent electronic systems.  
 My work spans **embedded systems, AI-driven automation, power & control systems, and real-time hardware development**.  
